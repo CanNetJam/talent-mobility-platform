@@ -1,0 +1,205 @@
+import { scoreJob, filterAndRankJobs } from "./matcher";
+import { Job, Profile } from "./types";
+
+describe("scoreJob", () => {
+    const mockProfile: Profile = {
+        name: "John Doe",
+        skills: ["JavaScript", "React", "TypeScript"],
+        experience: 5,
+    };
+
+    const mockJob: Job = {
+        id: 1,
+        title: "Frontend Developer",
+        company: "Tech Corp",
+        skills: ["JavaScript", "React"],
+        minExperience: 3,
+        description: "Build great UIs",
+    };
+
+    it("should award 3 points per matched skill", () => {
+        const score = scoreJob(mockProfile, mockJob);
+        // 2 matched skills (JavaScript, React) = 2 * 3 = 6 points
+        // + 2 points for experience (5 >= 3) = 8 total
+        expect(score).toBe(8);
+    });
+
+    it("should perform case-insensitive skill matching", () => {
+        const profileLower: Profile = {
+            ...mockProfile,
+            skills: ["javascript", "react"],
+        };
+
+        const jobUpper: Job = {
+            ...mockJob,
+            skills: ["JAVASCRIPT", "REACT"],
+        };
+
+        const score = scoreJob(profileLower, jobUpper);
+        expect(score).toBe(8);
+    });
+
+    it("should return 0 when no skills match", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            skills: ["Python", "Django"],
+        };
+
+        const score = scoreJob(profile, mockJob);
+        expect(score).toBe(0);
+    });
+
+    it("should return 0 if only experience matches (no skills)", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            skills: [],
+        };
+
+        // Only experience matches, but score calculation: 0 * 3 + 2 = 2, which returns 0
+        const score = scoreJob(profile, mockJob);
+        expect(score).toBe(0);
+    });
+
+    it("should add 2 points when experience meets minimum", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            experience: 3,
+        };
+
+        const score = scoreJob(profile, mockJob);
+        // 2 matched skills * 3 = 6 + 2 for experience = 8
+        expect(score).toBe(8);
+    });
+
+    it("should not add experience bonus if experience is below minimum", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            experience: 2,
+        };
+
+        const score = scoreJob(profile, mockJob);
+        // 2 matched skills * 3 = 6 (no experience bonus)
+        expect(score).toBe(6);
+    });
+
+    it("should handle single skill match with experience", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            skills: ["JavaScript"],
+        };
+
+        const score = scoreJob(profile, mockJob);
+        // 1 matched skill * 3 + 2 experience = 5
+        expect(score).toBe(5);
+    });
+
+    it("should handle multiple matching skills", () => {
+        const profile: Profile = {
+            ...mockProfile,
+            skills: ["JavaScript", "React", "TypeScript", "Node.js"],
+        };
+
+        const jobWithMany: Job = {
+            ...mockJob,
+            skills: ["JavaScript", "React", "TypeScript"],
+        };
+
+        const score = scoreJob(profile, jobWithMany);
+        // 3 matched skills * 3 + 2 experience = 11
+        expect(score).toBe(11);
+    });
+});
+
+describe("filterAndRankJobs", () => {
+    const mockProfile: Profile = {
+        name: "Jane Smith",
+        skills: ["JavaScript", "React"],
+        experience: 4,
+    };
+
+    const mockJobs: Job[] = [
+        {
+            id: 1,
+            title: "Frontend Dev",
+            company: "Company A",
+            skills: ["JavaScript", "React"],
+            minExperience: 2,
+            description: "Build UIs",
+        },
+        {
+            id: 2,
+            title: "Backend Dev",
+            company: "Company B",
+            skills: ["Python", "Django"],
+            minExperience: 3,
+            description: "Build APIs",
+        },
+        {
+            id: 3,
+            title: "Full Stack Dev",
+            company: "Company C",
+            skills: ["JavaScript", "Node.js"],
+            minExperience: 3,
+            description: "Build full stack",
+        },
+    ];
+
+    it("should filter out jobs with no matches (score 0)", () => {
+        const result = filterAndRankJobs(mockProfile, mockJobs);
+        // Only jobs 1 and 3 should match (job 2 has no matching skills)
+        expect(result.length).toBe(2);
+        expect(result.some(j => j.id === 2)).toBe(false);
+    });
+
+    it("should rank jobs by score in descending order", () => {
+        const result = filterAndRankJobs(mockProfile, mockJobs);
+        // Job 1 score: 2 skills * 3 + 2 exp = 8
+        // Job 3 score: 1 skill * 3 + 2 exp = 5
+        expect(result[0].id).toBe(1);
+        expect(result[1].id).toBe(3);
+    });
+
+    it("should add score property to jobs", () => {
+        const result = filterAndRankJobs(mockProfile, mockJobs);
+        result.forEach(job => {
+            expect(job.score).toBeDefined();
+            expect(typeof job.score).toBe("number");
+        });
+    });
+
+    it("should return empty array when no jobs match", () => {
+        const profile: Profile = {
+            name: "No Match",
+            skills: ["Rust", "Go"],
+            experience: 1,
+        };
+
+        const result = filterAndRankJobs(profile, mockJobs);
+        expect(result.length).toBe(0);
+    });
+
+    it("should return all jobs when profile has all required skills", () => {
+        const profile: Profile = {
+            name: "Full Match",
+            skills: ["JavaScript", "React", "Python", "Django", "Node.js"],
+            experience: 5,
+        };
+
+        const result = filterAndRankJobs(profile, mockJobs);
+        expect(result.length).toBe(3);
+    });
+
+    it("should handle empty job list", () => {
+        const result = filterAndRankJobs(mockProfile, []);
+        expect(result).toEqual([]);
+    });
+
+    it("should preserve job properties while adding score", () => {
+        const result = filterAndRankJobs(mockProfile, mockJobs);
+        result.forEach((job, index) => {
+            expect(job.title).toBeDefined();
+            expect(job.company).toBeDefined();
+            expect(job.description).toBeDefined();
+        });
+    });
+});

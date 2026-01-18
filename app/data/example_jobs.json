@@ -1,0 +1,412 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechNova",
+    "skills": ["JavaScript", "React", "HTML", "CSS", "Tailwind"],
+    "minExperience": 3,
+    "description": "Build and maintain responsive web interfaces using React."
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "CloudCore",
+    "skills": ["Node.js", "Express", "PostgreSQL", "Redis"],
+    "minExperience": 5,
+    "description": "Develop scalable backend services and REST APIs."
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Engineer",
+    "company": "StackLab",
+    "skills": ["React", "Node.js", "MongoDB", "TypeScript"],
+    "minExperience": 4,
+    "description": "Work across frontend and backend to deliver full features.",
+    "score": 92
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Designer",
+    "company": "DesignHub",
+    "skills": ["Figma", "User Research", "Prototyping"],
+    "minExperience": 2,
+    "description": "Design user-friendly interfaces and experiences."
+  },
+  {
+    "id": 5,
+    "title": "DevOps Engineer",
+    "company": "CloudNine",
+    "skills": ["AWS", "Docker", "Kubernetes", "CI/CD"],
+    "minExperience": 6,
+    "description": "Maintain deployment pipelines and cloud infrastructure."
+  },
+  {
+    "id": 6,
+    "title": "Product Manager",
+    "company": "Softline",
+    "skills": ["Agile", "Scrum", "Roadmapping"],
+    "minExperience": 4,
+    "description": "Own product roadmap and collaborate with stakeholders."
+  },
+  {
+    "id": 7,
+    "title": "Mobile Developer",
+    "company": "Appify",
+    "skills": ["Flutter", "Dart", "Firebase"],
+    "minExperience": 3,
+    "description": "Develop cross-platform mobile applications."
+  },
+  {
+    "id": 8,
+    "title": "QA Engineer",
+    "company": "QualityFirst",
+    "skills": ["Cypress", "Jest", "Automation"],
+    "minExperience": 5,
+    "description": "Ensure software quality through testing and automation."
+  },
+  {
+    "id": 9,
+    "title": "Engineering Manager",
+    "company": "WebCore",
+    "skills": ["Leadership", "System Design", "Mentoring"],
+    "minExperience": 8,
+    "description": "Lead engineering teams and oversee architecture."
+  },
+  {
+    "id": 10,
+    "title": "Data Analyst",
+    "company": "DataNest",
+    "skills": ["SQL", "Excel", "Python"],
+    "minExperience": 1,
+    "description": "Analyze datasets and produce business insights."
+  },
+
+  {
+    "id": 11,
+    "title": "Software Engineer",
+    "company": "ByteWorks",
+    "skills": ["Java", "Spring Boot", "MySQL"],
+    "minExperience": 4,
+    "description": "Develop backend services for enterprise systems."
+  },
+  {
+    "id": 12,
+    "title": "Content Strategist",
+    "company": "MediaFlow",
+    "skills": ["SEO", "Content Planning", "Analytics"],
+    "minExperience": 3,
+    "description": "Plan and execute digital content strategies."
+  },
+  {
+    "id": 13,
+    "title": "Solutions Architect",
+    "company": "EnterpriseSoft",
+    "skills": ["Cloud Architecture", "Microservices"],
+    "minExperience": 7,
+    "description": "Design scalable enterprise solutions."
+  },
+  {
+    "id": 14,
+    "title": "Junior UI Designer",
+    "company": "CreativeBox",
+    "skills": ["Figma", "Design Systems"],
+    "minExperience": 1,
+    "description": "Assist in designing UI components."
+  },
+  {
+    "id": 15,
+    "title": "Cloud Engineer",
+    "company": "SkyNet",
+    "skills": ["AWS", "Terraform", "Linux"],
+    "minExperience": 5,
+    "description": "Build and manage cloud infrastructure."
+  },
+
+  {
+    "id": 16,
+    "title": "QA Tester",
+    "company": "TestLab",
+    "skills": ["Selenium", "Manual Testing"],
+    "minExperience": 3,
+    "description": "Execute test cases and report bugs."
+  },
+  {
+    "id": 17,
+    "title": "Data Engineer",
+    "company": "NordData",
+    "skills": ["Python", "Airflow", "BigQuery"],
+    "minExperience": 6,
+    "description": "Build and maintain data pipelines."
+  },
+  {
+    "id": 18,
+    "title": "HR Specialist",
+    "company": "PeopleFirst",
+    "skills": ["Recruitment", "Onboarding"],
+    "minExperience": 4,
+    "description": "Manage hiring and employee onboarding."
+  },
+  {
+    "id": 19,
+    "title": "IT Director",
+    "company": "GlobalTech",
+    "skills": ["IT Strategy", "Leadership", "Budgeting"],
+    "minExperience": 10,
+    "description": "Oversee IT operations and strategy."
+  },
+  {
+    "id": 20,
+    "title": "Marketing Analyst",
+    "company": "MarketEdge",
+    "skills": ["SEO", "Google Analytics"],
+    "minExperience": 3,
+    "description": "Analyze marketing campaigns and performance."
+  },
+
+  {
+    "id": 21,
+    "title": "Junior Web Developer",
+    "company": "DevStart",
+    "skills": ["JavaScript", "Git", "REST"],
+    "minExperience": 1,
+    "description": "Support web development tasks."
+  },
+  {
+    "id": 22,
+    "title": "System Analyst",
+    "company": "NipponSoft",
+    "skills": ["Requirements Analysis", "UML"],
+    "minExperience": 6,
+    "description": "Analyze and document system requirements."
+  },
+  {
+    "id": 23,
+    "title": "Business Analyst",
+    "company": "BizFlow",
+    "skills": ["Process Mapping", "SQL"],
+    "minExperience": 4,
+    "description": "Translate business needs into technical requirements."
+  },
+  {
+    "id": 24,
+    "title": "UX Researcher",
+    "company": "UXLab",
+    "skills": ["User Interviews", "Usability Testing"],
+    "minExperience": 4,
+    "description": "Conduct research to improve UX."
+  },
+  {
+    "id": 25,
+    "title": "Game Developer",
+    "company": "PlayForge",
+    "skills": ["Unity", "C#", "Game Physics"],
+    "minExperience": 3,
+    "description": "Develop gameplay systems and mechanics."
+  },
+
+  {
+    "id": 26,
+    "title": "Finance Manager",
+    "company": "FinCorp",
+    "skills": ["Budgeting", "Forecasting"],
+    "minExperience": 7,
+    "description": "Manage financial planning and reporting."
+  },
+  {
+    "id": 27,
+    "title": "Network Engineer",
+    "company": "NetSecure",
+    "skills": ["Networking", "Firewalls", "Security"],
+    "minExperience": 5,
+    "description": "Maintain secure network infrastructure."
+  },
+  {
+    "id": 28,
+    "title": "Graduate Developer",
+    "company": "CodeCamp",
+    "skills": ["Python", "APIs", "Git"],
+    "minExperience": 0,
+    "description": "Entry-level role for recent graduates."
+  },
+  {
+    "id": 29,
+    "title": "Operations Manager",
+    "company": "LogiPro",
+    "skills": ["Operations", "Process Optimization"],
+    "minExperience": 8,
+    "description": "Oversee operational efficiency."
+  },
+  {
+    "id": 30,
+    "title": "Digital Marketer",
+    "company": "AdWave",
+    "skills": ["SEO", "Social Media", "Content Marketing"],
+    "minExperience": 3,
+    "description": "Execute digital marketing campaigns."
+  },
+
+  {
+    "id": 31,
+    "title": "Security Analyst",
+    "company": "SecureIT",
+    "skills": ["Cybersecurity", "Risk Assessment"],
+    "minExperience": 6,
+    "description": "Monitor and respond to security threats."
+  },
+  {
+    "id": 32,
+    "title": "HR Coordinator",
+    "company": "PeopleHub",
+    "skills": ["HRIS", "Coordination"],
+    "minExperience": 2,
+    "description": "Support HR operations."
+  },
+  {
+    "id": 33,
+    "title": "Chief Technology Officer",
+    "company": "InnovateX",
+    "skills": ["Technology Strategy", "Leadership"],
+    "minExperience": 12,
+    "description": "Define technical vision and leadership."
+  },
+  {
+    "id": 34,
+    "title": "Project Manager",
+    "company": "BuildIT",
+    "skills": ["Agile", "Project Planning"],
+    "minExperience": 5,
+    "description": "Manage project timelines and delivery."
+  },
+  {
+    "id": 35,
+    "title": "Technical Support Lead",
+    "company": "HelpDeskPro",
+    "skills": ["Customer Support", "Troubleshooting"],
+    "minExperience": 4,
+    "description": "Lead technical support teams."
+  },
+
+  {
+    "id": 36,
+    "title": "Business Consultant",
+    "company": "ConsultPlus",
+    "skills": ["Strategy", "Business Analysis"],
+    "minExperience": 6,
+    "description": "Advise clients on business strategy."
+  },
+  {
+    "id": 37,
+    "title": "Software Engineering Intern",
+    "company": "NextGen",
+    "skills": ["JavaScript", "React"],
+    "minExperience": 0,
+    "description": "Assist in development tasks."
+  },
+  {
+    "id": 38,
+    "title": "QA Lead",
+    "company": "TestPro",
+    "skills": ["Automation", "Team Leadership"],
+    "minExperience": 7,
+    "description": "Lead QA strategy and execution."
+  },
+  {
+    "id": 39,
+    "title": "Hardware Engineer",
+    "company": "ChipTech",
+    "skills": ["Embedded Systems", "C"],
+    "minExperience": 4,
+    "description": "Design and test hardware components."
+  },
+  {
+    "id": 40,
+    "title": "Operations Analyst",
+    "company": "OpsSmart",
+    "skills": ["Reporting", "Process Analysis"],
+    "minExperience": 3,
+    "description": "Analyze operational data."
+  },
+
+  {
+    "id": 41,
+    "title": "Site Reliability Engineer",
+    "company": "CloudOps",
+    "skills": ["Monitoring", "Automation"],
+    "minExperience": 6,
+    "description": "Ensure system reliability and uptime."
+  },
+  {
+    "id": 42,
+    "title": "Technical Writer",
+    "company": "DocuTech",
+    "skills": ["Documentation", "API Docs"],
+    "minExperience": 3,
+    "description": "Write technical documentation."
+  },
+  {
+    "id": 43,
+    "title": "ERP Consultant",
+    "company": "ERP Solutions",
+    "skills": ["SAP", "Process Design"],
+    "minExperience": 7,
+    "description": "Implement and optimize ERP systems."
+  },
+  {
+    "id": 44,
+    "title": "Social Media Manager",
+    "company": "BrandBoost",
+    "skills": ["Content Scheduling", "Analytics"],
+    "minExperience": 2,
+    "description": "Manage social media presence."
+  },
+  {
+    "id": 45,
+    "title": "Data Scientist",
+    "company": "InsightAI",
+    "skills": ["Machine Learning", "Python", "Statistics"],
+    "minExperience": 6,
+    "description": "Build predictive models.",
+    "score": 95
+  },
+
+  {
+    "id": 46,
+    "title": "Blockchain Developer",
+    "company": "ChainLab",
+    "skills": ["Solidity", "Smart Contracts"],
+    "minExperience": 5,
+    "description": "Develop blockchain-based applications."
+  },
+  {
+    "id": 47,
+    "title": "Support Engineer",
+    "company": "HelpWare",
+    "skills": ["Customer Support", "Troubleshooting"],
+    "minExperience": 3,
+    "description": "Provide technical support."
+  },
+  {
+    "id": 48,
+    "title": "AI Research Engineer",
+    "company": "NeuroTech",
+    "skills": ["Deep Learning", "Python", "PyTorch"],
+    "minExperience": 6,
+    "description": "Research and develop AI models."
+  },
+  {
+    "id": 49,
+    "title": "Technical Recruiter",
+    "company": "HireFast",
+    "skills": ["Recruitment", "Interviewing"],
+    "minExperience": 4,
+    "description": "Hire technical talent."
+  },
+  {
+    "id": 50,
+    "title": "Platform Engineer",
+    "company": "CoreSystems",
+    "skills": ["Kubernetes", "Go", "Platform Engineering"],
+    "minExperience": 6,
+    "description": "Build internal developer platforms."
+  }
+]

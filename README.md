@@ -1,3 +1,37 @@
+# Talent Matching Dashboard
+
+## Overview
+A mock talent mobility dashboard that simulates job matching
+based on user profile inputs.
+
+## Features
+- Profile-based job matching
+- Scoring algorithm
+- Application tracking
+- Responsive UI
+- Unit test ready
+
+## Tech Stack
+- Next.js + TypeScript
+- TailwindCSS
+- MaterialUI
+
+## Matching Logic
+Explain the scoring logic in plain English.
+
+## Trade-offs
+- Used of json file as data source instead of a full on backend API
+- Local state instead of DB
+- Simple algorithm for clarity
+
+## Next Steps
+- State Management
+- Backend API/Query
+- Auth (JWT)
+- Persist applications
+- Real ATS integration
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
