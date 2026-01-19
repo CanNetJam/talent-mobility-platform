@@ -22,7 +22,8 @@ export default function Dashboard({
   } = useJobMatcher(initialJobs);
   const {
     appliedJobs,
-    setAppliedJobs
+    setAppliedJobs,
+    proccessApplication
   } = useJobsApplied();
 
   return (
@@ -52,10 +53,11 @@ export default function Dashboard({
         />
 
         <JobsList
+          profile={profile}
           jobs={jobs}
           isLoading={isLoading}
           appliedJobs={appliedJobs}
-          setAppliedJobs={setAppliedJobs}
+          proccessApplication={proccessApplication}
         />
       </div>
     </>

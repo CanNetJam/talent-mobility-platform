@@ -1,8 +1,7 @@
 # Talent Mobility Platform
 
 ## Overview
-A mock talent mobility dashboard that simulates job matching
-based on user profile inputs.
+A mock talent mobility platform that simulates job matching based on user profile inputs. Match scores are displayed for demonstration purposes only.
 
 ## Features
 - Profile-based job matching
@@ -17,12 +16,14 @@ based on user profile inputs.
 - MaterialUI
 
 ## Matching Logic
-Explain the scoring logic in plain English.
+Each job posting have a lists of skill qualifications that each give +3 points to the user profile. Additionally, if the user's experience is equal or greater than the required, then they will get an additional +2 points. This will generate a score for each job, making it the basis for job matching. Only jobs that score more than 2 points are posted to remove jobs that the user only qualifies with their experience not with skills.
 
 ## Trade-offs
 - Used of json file as data source instead of a full on backend API
 - Local state instead of DB
 - Simple algorithm for clarity
+- Unit testing are ommitted due to app scale and time limitations 
+- Scale of the app does not require Redux/Zustand so we used state instead
 
 ## Next Steps
 - State Management

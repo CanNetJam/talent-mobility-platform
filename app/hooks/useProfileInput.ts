@@ -12,7 +12,7 @@ export default function useProfileInput({
 }: {
     profile: Profile;
     onChange: (profile: Profile) => void;
-    setAppliedJobs:  Dispatch<SetStateAction<number[]>>;
+    setAppliedJobs: Dispatch<SetStateAction<number[]>>;
 }) {
     // State for form inputs
     const [name, setName] = useState(profile.name);
@@ -21,6 +21,15 @@ export default function useProfileInput({
 
     // Submit profile changes to parent component
     const handleSubmit = () => {
+        if (!name.trim()) {
+            alert("Name cannot be empty.");
+            return;
+        }
+        if (skillsInput.length === 0) {
+            alert("Skills cannot be empty.");
+            return;
+        }
+
         const skills = skillsInput.map(s => s.trim());
         onChange({ name, skills, experience });
     };

@@ -20,12 +20,17 @@ export default function SkillContainer({
                 <input
                     type="text"
                     placeholder="Type here..."
-                    className="p-1"
+                    className="p-1 w-28 sm:w-32"
                     value={skill}
                     onChange={(e) => setSkill(e.target.value)}
                 />
                 <button
                     onClick={() => {
+                        if (skill.trim() === "") {
+                            alert("Please input a valid skill.");
+                            return;
+                        }
+
                         setSkills(prev => prev.concat(skill))
                         setSkill("")
                     }}

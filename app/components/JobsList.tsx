@@ -1,19 +1,21 @@
 "use client";
-import { Job } from "@/app/lib/types";
+import { Job, Profile } from "@/app/lib/types";
 import { Button } from "@mui/material";
 import EmptyJobsList from "./EmptyJobsList";
 import JobsListSkeleton from "./JobsListSkeleton";
 
 export default function JobsList({
+    profile,
     jobs,
     isLoading,
     appliedJobs,
-    setAppliedJobs
+    proccessApplication
 }: {
+    profile: Profile;
     jobs: Job[];
     isLoading: boolean;
     appliedJobs: number[];
-    setAppliedJobs: (jobs: number[]) => void;
+    proccessApplication: (profile: Profile, jobId: number) => void;
 }) {
     return (
         <>
@@ -35,7 +37,7 @@ export default function JobsList({
                                     </div>
 
                                     <Button
-                                        onClick={() => setAppliedJobs([...appliedJobs, job.id])}
+                                        onClick={() => proccessApplication(profile, job.id)}
                                         variant="contained"
                                         color="primary"
                                         size="small"
