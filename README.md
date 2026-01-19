@@ -1,13 +1,13 @@
 # Talent Mobility Platform
 
 ## Overview
-A mock talent mobility platform that simulates job matching based on user profile inputs. Match scores are displayed for demonstration purposes only.
+A mock talent mobility platform that simulates job matching based on user profile inputs. Match scores are displayed for demonstration purposes only. Due to time constraint the design is minimal, leaning the focus more towards the architecture of the system.
 
 ## Features
 - Profile-based job matching
 - Scoring algorithm
 - Application tracking
-- Responsive UI
+- Mobile Responsive UI
 - Unit test ready
 
 ## Tech Stack
@@ -25,13 +25,24 @@ Each job posting have a lists of skill qualifications that each give +3 points t
 - Unit testing are ommitted due to app scale and time limitations 
 - Scale of the app does not require Redux/Zustand so we used state instead
 
+## How to Use
+- Enter user profile: name, experience & skills
+- Skills are added one by one, press + after typing
+- Click apply to submit an application
+- Restrictions are put in action to facilitate user error
+- Current applications are put in a drawer, accessed by clicking the My Applications tab
+
 ## Next Steps
 - State Management
+- Caching 
+- Pagination/Virtualization
+- Proper routing
 - Backend API/Query
 - Auth (JWT)
 - Persist applications
 - Real ATS integration
 
+# Nextjs 
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
